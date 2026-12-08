@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>جدول الزيت والحنا - ديسمبر</title>
+<style>
+:root{--rose:#A8325A;--cream:#FBF1EA;--brown:#5A3A22;--ink:#3B2A22}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;min-height:100vh;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+button{font-family:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="fl" viewBox="-50 -50 100 100"><g fill="#E58AA6"><ellipse cx="0" cy="-27" rx="15" ry="22"/><ellipse cx="0" cy="-27" rx="15" ry="22" transform="rotate(72)"/><ellipse cx="0" cy="-27" rx="15" ry="22" transform="rotate(144)"/><ellipse cx="0" cy="-27" rx="15" ry="22" transform="rotate(216)"/><ellipse cx="0" cy="-27" rx="15" ry="22" transform="rotate(288)"/></g><circle r="11" fill="#F4B942"/><circle r="5" fill="#C2762B"/></symbol>
+<symbol id="rs" viewBox="-50 -50 100 100"><circle r="42" fill="#C2476B"/><path d="M0 -32 C26 -32 34 0 13 15 C-6 28 -30 13 -25 -9 C-21 -28 9 -30 15 -13 C19 0 4 9 -4 2" fill="none" stroke="#F7C6D4" stroke-width="5" stroke-linecap="round"/><circle r="42" fill="none" stroke="#9C2F52" stroke-width="3"/></symbol>
+<symbol id="lf" viewBox="0 0 60 30"><path d="M2 15 C15 -2 45 -2 58 15 C45 32 15 32 2 15Z" fill="#6F9460"/><path d="M6 15 H54" stroke="#4E7142" stroke-width="2"/></symbol>
+</defs></svg>
+
+<style>
+.page{position:relative;max-width:480px;margin:0 auto;padding:28px 16px 120px;overflow:hidden;min-height:100vh}
+.deco{position:absolute;pointer-events:none}
+.head{position:relative;text-align:center}
+.head h1{margin:0;font-size:34px;font-weight:800;line-height:1.25;color:var(--rose)}
+.head .m{font-size:20px;font-weight:700;color:var(--brown)}
+.legend{display:flex;gap:10px;justify-content:center;margin-top:8px}
+.pill{padding:2px 16px;border-radius:999px;font-size:15px;font-weight:700}
+.pill.o{background:#FBE3A6;color:#6B4308}.pill.h{background:#5A3A22;color:#fff}
+.count{position:relative;text-align:center;margin:14px 0 6px;font-size:16px;font-weight:700;color:var(--brown)}
+</style>
+<main class="page">
+<svg class="deco" width="110" height="110" viewBox="-50 -50 100 100" aria-hidden="true" style="top:-18px;right:-18px"><use href="#fl"/></svg>
+<svg class="deco" width="64" height="64" viewBox="-50 -50 100 100" aria-hidden="true" style="top:52px;right:44px;transform:rotate(20deg)"><use href="#rs"/></svg>
+<svg class="deco" width="110" height="110" viewBox="-50 -50 100 100" aria-hidden="true" style="top:-18px;left:-18px"><use href="#rs"/></svg>
+<svg class="deco" width="64" height="64" viewBox="-50 -50 100 100" aria-hidden="true" style="top:54px;left:44px;transform:rotate(-15deg)"><use href="#fl"/></svg>
+<svg class="deco" width="56" height="28" viewBox="0 0 60 30" aria-hidden="true" style="top:104px;right:2px;transform:rotate(35deg)"><use href="#lf"/></svg>
+<svg class="deco" width="56" height="28" viewBox="0 0 60 30" aria-hidden="true" style="top:104px;left:2px;transform:rotate(-35deg) scaleX(-1)"><use href="#lf"/></svg>
+
+<header class="head">
+<h1>جدول الزيت والحنا</h1>
+<div class="m">ديسمبر 2026</div>
+<div class="legend"><span class="pill o">زيت</span><span class="pill h">حنا</span></div>
+</header>
+<div class="count" id="count" aria-live="polite"></div>
+<div id="warn" style="position:relative;display:none;text-align:center;font-size:13px;color:#8A2B2B;margin-bottom:6px">المتصفح ما يسمح بحفظ العلامات، فتروح إذا سكرت الصفحة.</div>
+<div id="weeks"></div>
+<div style="position:relative;text-align:center;font-size:14px;font-weight:500;color:var(--brown);margin-top:18px">اضغط على اليوم إذا خلصته ويصير «تم». آخر جمعة تقع في 1 يناير.</div>
+<svg class="deco" width="130" height="130" viewBox="-50 -50 100 100" aria-hidden="true" style="bottom:-30px;right:-24px"><use href="#fl"/></svg>
+<svg class="deco" width="130" height="130" viewBox="-50 -50 100 100" aria-hidden="true" style="bottom:-30px;left:-24px"><use href="#rs"/></svg>
+</main>
+
+<style>
+.week{position:relative;margin-top:14px}
+.wl{display:inline-block;background:var(--rose);color:#fff;border-radius:999px;padding:2px 16px;font-size:15px;font-weight:700;margin-bottom:6px}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.cell{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 4px;min-height:96px;border-radius:18px;cursor:pointer;text-align:center;font-weight:700;color:var(--ink)}
+.cell .n{font-size:15px}
+.cell .d{font-size:22px;font-weight:800;line-height:1.2}
+.cell .b{margin-top:6px;padding:2px 12px;border-radius:999px;font-size:15px}
+.cell.oil{background:#FFF6DC;border:2px solid #E9C46A}.cell.oil .b{background:#FBE3A6;color:#6B4308}
+.cell.henna{background:#F1E4D8;border:2px solid #8A5A3B}.cell.henna .b{background:#5A3A22;color:#fff}
+.cell.done{background:#E3F0DC;border:2px solid #4E7142}.cell.done .b{background:#3F7A3A;color:#fff}
+.cell:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+</style>
+<script>
+(function(){
+var KEY='oilhenna-dec-2026';
+var weeks=[
+[['d8','oil','الثلاثاء','8 ديسمبر'],['d10','henna','الخميس','10 ديسمبر'],['d11','oil','الجمعة','11 ديسمبر']],
+[['d14','oil','الاثنين','14 ديسمبر'],['d17','henna','الخميس','17 ديسمبر'],['d18','oil','الجمعة','18 ديسمبر']],
+[['d21','oil','الاثنين','21 ديسمبر'],['d24','henna','الخميس','24 ديسمبر'],['d25','oil','الجمعة','25 ديسمبر']],
+[['d28','oil','الاثنين','28 ديسمبر'],['d31','henna','الخميس','31 ديسمبر'],['j1','oil','الجمعة','1 يناير']]
+];
+var done={d8:true};
+try{var v=localStorage.getItem(KEY);if(v)done=JSON.parse(v);localStorage.setItem(KEY+'-t','1');}catch(e){document.getElementById('warn').style.display='block';}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(done));}catch(e){}}
+function render(){
+var html='',total=0,cnt=0;
+weeks.forEach(function(w,i){
+html+='<section class="week"><div class="wl">الأسبوع '+(i+1)+'</div><div class="row">';
+w.forEach(function(d){
+total++;var isDone=!!done[d[0]];if(isDone)cnt++;
+var base=d[1]==='oil'?'زيت':'حنا';
+html+='<button class="cell '+d[1]+(isDone?' done':'')+'" data-id="'+d[0]+'" aria-pressed="'+isDone+'"><span class="n">'+d[2]+'</span><span class="d">'+d[3]+'</span><span class="b">'+base+(isDone?' - تم':'')+'</span></button>';
+});
+html+='</div></section>';
+});
+document.getElementById('weeks').innerHTML=html;
+document.getElementById('count').textContent='خلّصت '+cnt+' من '+total;
+}
+document.getElementById('weeks').addEventListener('click',function(e){
+var b=e.target.closest('.cell');if(!b)return;
+var id=b.getAttribute('data-id');done[id]=!done[id];save();render();
+});
+render();
+})();
+</script>
+</body>
+</html>
